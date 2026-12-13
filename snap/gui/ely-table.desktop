@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyTable
+Exec=ely-office.table %F
+MimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.oasis.opendocument.spreadsheet;application/vnd.ms-excel;text/csv;text/tab-separated-values;
+Icon=${SNAP}/meta/gui/ely-table.png
+Categories=Office;Spreadsheet;
+StartupWMClass=ely-table
+Terminal=false

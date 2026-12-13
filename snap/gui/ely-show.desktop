@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyShow
+Exec=ely-office.show %F
+MimeType=application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.oasis.opendocument.presentation;application/vnd.ms-powerpoint;
+Icon=${SNAP}/meta/gui/ely-show.png
+Categories=Office;Presentation;
+StartupWMClass=ely-show
+Terminal=false

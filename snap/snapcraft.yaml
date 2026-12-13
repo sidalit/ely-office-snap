@@ -1,0 +1,76 @@
+name: ely-office
+base: core26
+version: '0.1.21'
+title: Ely Office
+icon: snap/gui/ely-office.png
+summary: Edit documents, spreadsheets, presentations and PDFs
+description: |
+  Ely Office includes editors for documents, spreadsheets, presentations,
+  PDFs and Markdown, plus a graphical Git client.
+
+  The snap uses the official Linux release and preserves the notices for its
+  bundled engines and fonts. Matching source archives are available at
+  https://github.com/ELY-Open-Source/ElyOffice/releases.
+
+  ElyMail and cross-session crash recovery require the kernel keyring and
+  are unavailable in this snap.
+license: MIT AND MPL-2.0 AND AGPL-3.0-or-later AND GPL-2.0-only AND OFL-1.1
+grade: stable
+confinement: strict
+website: https://office.elygpui.com
+source-code:
+  - https://github.com/ELY-Open-Source/ElyOffice
+  - https://github.com/sidalit/ely-office-snap
+issues:
+  - https://github.com/ELY-Open-Source/ElyOffice/issues
+  - https://github.com/sidalit/ely-office-snap/issues
+contact: https://github.com/sidalit/ely-office-snap/issues
+
+platforms:
+  amd64:
+
+apps:
+  ely-office:
+    command: opt/ely-office/ely-doc/bin/ely-doc
+    extensions: [gnome]
+    plugs: [home]
+  table:
+    command: opt/ely-office/ely-table/bin/ely-table
+    extensions: [gnome]
+    plugs: [home]
+  show:
+    command: opt/ely-office/ely-show/bin/ely-show
+    extensions: [gnome]
+    plugs:
+      - audio-playback
+      - home
+  pdf:
+    command: opt/ely-office/ely-pdf/bin/ely-pdf
+    extensions: [gnome]
+    plugs: [home]
+  mark:
+    command: opt/ely-office/ely-mark/bin/ely-mark
+    extensions: [gnome]
+    plugs:
+      - home
+      - network
+  tree:
+    command: opt/ely-office/ely-tree/bin/ely-tree
+    extensions: [gnome]
+    plugs:
+      - home
+      - network
+
+parts:
+  ely-office:
+    plugin: dump
+    source: https://github.com/ELY-Open-Source/ElyOffice/releases/download/v$SNAPCRAFT_PROJECT_VERSION/ely-office_${SNAPCRAFT_PROJECT_VERSION}-1_amd64.deb
+    source-type: deb
+    override-build: |
+      craftctl default
+      for app in doc table show; do
+        ln -sfn ../../libreoffice "$CRAFT_PART_INSTALL/opt/ely-office/ely-$app/bin/libreoffice"
+      done
+    prime:
+      - opt/ely-office
+      - -opt/ely-office/ely-mail

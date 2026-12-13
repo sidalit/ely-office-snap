@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyPDF
+Exec=ely-office.pdf %F
+MimeType=application/pdf;application/epub+zip;
+Icon=${SNAP}/meta/gui/ely-pdf.png
+Categories=Office;Viewer;
+StartupWMClass=ely-pdf
+Terminal=false

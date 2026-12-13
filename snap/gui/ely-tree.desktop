@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyTree
+Exec=ely-office.tree %F
+MimeType=inode/directory;
+Icon=${SNAP}/meta/gui/ely-tree.png
+Categories=Development;RevisionControl;
+StartupWMClass=ely-tree
+Terminal=false

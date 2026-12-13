@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyDoc
+Exec=ely-office %F
+MimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.oasis.opendocument.text;application/msword;application/rtf;
+Icon=${SNAP}/meta/gui/ely-office.png
+Categories=Office;WordProcessor;
+StartupWMClass=ely-doc
+Terminal=false

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ElyMark
+Exec=ely-office.mark %F
+MimeType=text/markdown;
+Icon=${SNAP}/meta/gui/ely-mark.png
+Categories=Utility;TextEditor;
+StartupWMClass=ely-mark
+Terminal=false
