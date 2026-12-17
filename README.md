@@ -12,7 +12,7 @@
 [![Maintainer: sidaliteir](https://img.shields.io/badge/Maintainer-sidaliteir-2C8C3C?logo=snapcraft&logoColor=white)](https://snapcraft.io/publisher/sidaliteir)
 ![Architectures: amd64](https://img.shields.io/badge/Architectures-amd64-2C8C3C?logo=linux&logoColor=white)
 
-[Getting Started](#getting-started) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
+[Getting Started](#getting-started) · [Configure](#configure) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
 Unofficial snap packaging for [Ely Office](https://office.elygpui.com), a native office suite with Markdown and Git tools.
 
@@ -29,6 +29,10 @@ sudo snap install ely-office
 ```
 
 Open ElyDoc, ElyTable, ElyShow, ElyPDF, ElyMark or ElyTree from your application menu.
+
+## Configure
+
+There are no `snap set` options.
 
 ## Limitations
 
