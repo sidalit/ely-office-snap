@@ -33,11 +33,13 @@ apps:
   ely-office:
     command: opt/ely-office/ely-doc/bin/ely-doc
     extensions: [gnome]
-    plugs: [home]
+    plugs:
+      - home
   table:
     command: opt/ely-office/ely-table/bin/ely-table
     extensions: [gnome]
-    plugs: [home]
+    plugs:
+      - home
   show:
     command: opt/ely-office/ely-show/bin/ely-show
     extensions: [gnome]
@@ -47,7 +49,8 @@ apps:
   pdf:
     command: opt/ely-office/ely-pdf/bin/ely-pdf
     extensions: [gnome]
-    plugs: [home]
+    plugs:
+      - home
   mark:
     command: opt/ely-office/ely-mark/bin/ely-mark
     extensions: [gnome]
