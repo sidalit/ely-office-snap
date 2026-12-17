@@ -53,4 +53,4 @@ snapcraft pack
 
 ## License
 
-[MIT](LICENSE)
+Snap packaging: [MIT](https://github.com/sidalit/ely-office-snap/blob/main/LICENSE).
