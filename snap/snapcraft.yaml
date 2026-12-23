@@ -5,15 +5,26 @@ title: Ely Office
 icon: snap/gui/ely-office.png
 summary: Edit documents, spreadsheets, presentations and PDFs
 description: |
-  Ely Office includes editors for documents, spreadsheets, presentations,
-  PDFs and Markdown, plus a graphical Git client.
+  Ely Office is an office suite with editors for documents, spreadsheets,
+  presentations, PDFs and Markdown, plus a graphical Git client.
 
-  The snap uses the official Linux release and preserves the notices for its
-  bundled engines and fonts. Matching source archives are available at
-  https://github.com/ELY-Open-Source/ElyOffice/releases.
+  **Getting started**
 
-  ElyMail and cross-session crash recovery require the kernel keyring and
-  are unavailable in this snap.
+  Open ElyDoc, ElyTable, ElyShow, ElyPDF, ElyMark or ElyTree from your
+  application menu, or start them from a terminal:
+
+     ely-office ~/Documents/report.docx
+     ely-office.table ~/Documents/budget.xlsx
+     ely-office.show ~/Documents/slides.pptx
+     ely-office.pdf ~/Documents/paper.pdf
+     ely-office.mark ~/Documents/notes.md
+     ely-office.tree
+
+  **Access**
+
+  Ely Office can open files in your home directory. ElyTree works with local
+  repositories and HTTPS remotes. ElyMail and recovering unsaved work after a
+  restart are unavailable.
 license: MIT AND MPL-2.0 AND AGPL-3.0-or-later AND GPL-2.0-only AND OFL-1.1
 grade: stable
 confinement: strict
