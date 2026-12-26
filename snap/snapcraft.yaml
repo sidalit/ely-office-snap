@@ -1,6 +1,6 @@
 name: ely-office
 base: core26
-version: '0.1.21'
+version: '0.1.22'
 title: Ely Office
 icon: snap/gui/ely-office.png
 summary: Edit documents, spreadsheets, presentations and PDFs
